@@ -83,7 +83,7 @@ footer p{margin:8px 0 16px;font-size:14px;opacity:.8}
 </head>
 <body>
 
-<div class="countdown" id="cd">⏳ عرض الإطلاق ينتهي بعد 2d 8h 59m 45s</div>
+<div class="countdown" id="cd">⏳ عرض الإطلاق ينتهي بعد 2d 8h 28m 12s</div>
 <header>
   <button class="ic" onclick="openCart()">🛍<span class="badge" id="cnt">0</span></button>
   <span class="brand">Nizora</span>
@@ -152,8 +152,7 @@ const PRODUCTS = [
   {"id":6,"cat":"hoodies","fr":"Hoodie Noir Sport","ar":"هودي نوار سبور","old":89,"price":69,"sizes":["S","M","L","XL"],"e":"🧥","i":2,"x":0.03,"y":0.08,"w":0.4,"soon":true},
   {"id":7,"cat":"tees","fr":"T-shirt Blanc Oversize","ar":"تيشورت أبيض أوفرسايز","old":45,"price":35,"sizes":["S","M","L","XL"],"e":"👕","i":2,"x":0.36,"y":0.1,"w":0.34,"soon":true},
   {"id":16,"cat":"hoodies","fr":"Hoodie Gold","ar":"هودي جولد","old":99,"price":79,"sizes":["S","M","L","XL"],"e":"🧥","i":5,"x":0,"y":0.4,"w":0.45,"soon":true},
-  {"id":18,"cat":"tees","fr":"T-shirt Blanc Gold","ar":"تيشورت أبيض جولد","old":49,"price":39,"sizes":["S","M","L","XL"],"e":"👕","i":5,"x":0.58,"y":0.36,"w":0.42,"soon":true},
-  {"id":20,"cat":"caps","fr":"Casquette Gold","ar":"كاسكيت جولد","old":35,"price":25,"sizes":["Unique"],"e":"🧢","i":5,"x":0.28,"y":0.72,"w":0.3,"soon":true}
+  {"id":18,"cat":"tees","fr":"T-shirt Blanc Gold","ar":"تيشورت أبيض جولد","old":49,"price":39,"sizes":["S","M","L","XL"],"e":"👕","i":5,"x":0.58,"y":0.36,"w":0.42,"soon":true}
 ];
 const IMG_RATIO = {1:1,2:1,3:1,4:1,5:784/1168};
 /* الصور المدمجة داخل الملف (تُملأ تلقائياً من زر "الصور" عند فتح الملف على هاتفك) */
@@ -320,7 +319,7 @@ $("fphone").textContent=CONFIG.phone; $("fwa").textContent=CONFIG.whatsapp; $("f
 /* ===== لوحة المالك: تظهر فقط عند فتح الملف من هاتفك (ليس للزبائن) ===== */
 const isOwner = !location.protocol.startsWith("http") || location.hash==="#admin";
 if(isOwner) $("adminBtn").style.display="block";
-const BUILD="my8rwp0h";
+const BUILD="my8t19n6";
 /* تحميل تعديلات المالك المحفوظة على هذا الجهاز (فقط للمالك، وفقط إذا كانت مبنية على نفس النسخة المنشورة) */
 if(isOwner){ try{
   const d=JSON.parse(LS.getItem("nz_admin")||"null");
